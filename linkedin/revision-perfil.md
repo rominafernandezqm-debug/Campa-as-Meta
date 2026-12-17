@@ -150,3 +150,87 @@ Pedile a excompañeros de Smile, Shake Again y Quiroga que **validen** Estrategi
 5. Prestación de servicios + URL
 6. Logros en Smile y Shake Again
 7. Portada, Destacados y certificaciones
+
+---
+
+# Estrategia internacional: trabajo remoto afuera + Argentina
+
+Objetivo: que te encuentren **recruiters y empresas de afuera** (remoto) y **clientes y empresas de Argentina**, con un solo perfil.
+
+## La clave: perfil bilingüe
+LinkedIn permite tener **el mismo perfil en dos idiomas**. Cada persona ve automáticamente la versión en su idioma: un recruiter de EE. UU. o de Europa ve el inglés, y una pyme argentina ve el español.
+
+**Cómo:** en tu perfil → *Agregar perfil en otro idioma* (está en la columna derecha, debajo de "Editar perfil público y URL") → **English**. Ahí cargás titular, Acerca de y experiencia en inglés.
+
+> Dejá el **español como idioma principal** (tus clientes locales) y el **inglés como secundario**. Si preferís priorizar el remoto afuera, invertilo.
+
+## Titular en inglés
+```text
+Performance Marketing & Growth Strategist | 15+ years in Paid Media (Meta Ads, Google Ads, GA4) | Open to remote roles & consulting | Founder of Ideanza
+```
+
+## About en inglés
+```text
+I turn digital marketing budgets into customers. No fluff.
+
+For 15+ years I've worked in performance marketing across agencies, media groups and brands in Latin America: Clarín, Infobae and Quiroga Agencia de Medios, managing accounts such as Telecom Personal and Huawei. I then led performance teams as Team Leader at Shake Again and Head of Performance at Smile. Since 2023 I've also taught Google Analytics 4, Looker Studio, Google Tag Manager and Google Ads at Senpai Academy.
+
+What I bring:
+→ Paid media strategy and execution: Meta Ads and Google Ads
+→ Measurement and tracking: GA4 and Google Tag Manager
+→ Clear reporting: Looker Studio dashboards that drive decisions
+→ Growth strategy: account audits, funnels, budgets and channel mix
+→ Team leadership and training
+
+I'm direct, data-driven, and I don't promise miracles. I promise a clear plan and measurable results.
+
+🌎 Based in Buenos Aires (GMT-3), working remotely with strong overlap with US and European business hours. Fluent in English and Spanish.
+
+📩 Open to remote full-time roles and consulting projects. Send me a message.
+```
+
+## Experiencia en inglés (versión del perfil en inglés)
+| Español | English |
+|---|---|
+| Fundadora y Consultora Estratégica, Ideanza | Founder & Growth Strategy Consultant, Ideanza |
+| Paid Media Specialist, HOLASIM | Paid Media Specialist, HOLASIM |
+| Docente, Senpai Academy | Instructor: GA4, Looker Studio, GTM & Google Ads, Senpai Academy |
+| Head of Performance, Smile | Head of Performance, Smile |
+| Team Leader, Shake Again | Performance Team Lead, Shake Again |
+| Coordinadora regional, Quiroga | Regional Media Coordinator, Quiroga Agencia de Medios |
+| SEM & SMO Coordinator / Analyst | SEM & Social Media Coordinator / Analyst |
+| Responsable de Marketing online y mobile, Clarín | Online & Mobile Marketing Lead, Clarín Global |
+
+Usá en inglés la misma fórmula de logros: *"Managed $[X]/month in ad spend across Meta and Google; reduced CPA by [X]%; led a team of [X]."* Los recruiters de afuera filtran por **números y herramientas**.
+
+## "Open to Work" bien configurado
+*Abierto a → Buscar empleo*:
+- **Cargos (hasta 5):** Performance Marketing Manager · Paid Media Manager · Head of Performance · Growth Marketing Manager · Digital Marketing Strategist
+- **Modalidad:** Remoto (y Híbrido/Presencial si te sirve en Buenos Aires)
+- **Ubicaciones:** Argentina · Estados Unidos · España · América Latina · Unión Europea
+- **Tipo:** Tiempo completo · Contrato · Media jornada
+- **Visibilidad: "Solo recruiters".** Sin el marco verde #OpenToWork: no choca con tu imagen de consultora ni lo ve todo el mundo. (LinkedIn intenta ocultarlo a los recruiters de tu empresa actual, pero no lo garantiza al 100 %.)
+
+Y además *Abierto a → Prestación de servicios* para clientes de consultoría (ver punto 6 de arriba).
+
+## Palabras clave que buscan los recruiters de afuera
+Asegurate de que aparezcan en titular, About, experiencia y aptitudes, **en inglés**:
+Performance Marketing · Paid Media · Paid Social · Paid Search · Meta Ads · Google Ads · GA4 · Google Tag Manager · Looker Studio · ROAS · CPA · Conversion Tracking · Media Buying · Growth Marketing · A/B Testing · E-commerce · Lead Generation · Budget Management · Team Leadership.
+
+## Certificaciones que pesan afuera
+1. **Meta Certified Media Buying Professional**: la más pedida en búsquedas de Paid Social.
+2. **Google Ads Search, Display, Video y Measurement**: Skillshop, gratis.
+3. **Google Analytics Certification (GA4)**: Skillshop, gratis.
+
+## Dónde buscar trabajo remoto
+| Tipo | Dónde |
+|---|---|
+| Empleo remoto global | LinkedIn Jobs (filtro *Remoto* + ubicación EE. UU. / UE), We Work Remotely, Remotive, Remote OK |
+| Enfocadas en talento de LatAm | Get on Board, Torre, Workana |
+| Freelance / consultoría | Upwork, Contra, Malt (España y Europa) |
+
+Para cobrar desde Argentina se suele usar **Deel**, **Payoneer** o **Wise**. Consultalo con tu contador por el tema impositivo.
+
+## Contenido: publicar en los dos idiomas
+- 2 posts por semana en español (clientes y empresas de Argentina) y 1 en inglés (recruiters y empresas de afuera).
+- Temas que muestran seniority: casos con números, errores comunes de medición, cómo armar un tablero en Looker Studio, estrategia de presupuesto en Meta y Google.
