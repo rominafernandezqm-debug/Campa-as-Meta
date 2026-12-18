@@ -1,28 +1,21 @@
-# Marca Ideanza
+# Marca Ideanza · Growth Marketing
 
-**Concepto:** la "i" de *idea* con su punto saliendo hacia adelante y hacia arriba. Una idea que avanza.
+Logos oficiales de Romina Fernandez para Ideanza.
 
 | Archivo | Uso |
 |---|---|
-| `ideanza-logo-horizontal.png` / `.svg` | Logo principal, fondo transparente |
-| `ideanza-logo-horizontal-claro.png` | Sobre fondo claro (documentos, propuestas) |
-| `ideanza-logo-horizontal-oscuro.png` | Sobre fondo oscuro |
-| `ideanza-simbolo.png` | Símbolo solo (ícono, favicon, redes) |
-| `linkedin-logo-pagina.png` | Logo de la página de empresa en LinkedIn |
-| `linkedin-portada-pagina.png` | Portada de la página de empresa (1128×191) |
-| `linkedin-portada-perfil.png` | Portada de tu perfil personal (1584×396) |
-
-Los PNG están exportados al doble de tamaño para que se vean nítidos.
+| `ideanza-simbolo.png` | Logo de la **página de empresa** en LinkedIn (400×400) y avatar en redes |
+| `ideanza-portada-pagina.png` | Portada de la **página de empresa** (formato 1128×191, se ve bien a 2000×339) |
+| `ideanza-portada-perfil-personal.png` | Portada de tu **perfil personal** (1584×396 en alta resolución). El texto va a la derecha porque la foto tapa la esquina inferior izquierda |
+| `ideanza-vista-pagina-linkedin.png` | Vista previa de cómo se ve la página de empresa |
 
 ## Colores
-| Nombre | Hex | Uso |
-|---|---|---|
-| Tinta | `#1B1E3D` | Color principal, textos y fondos |
-| Coral | `#FF5A3C` | Acento: el punto de la idea, botones, destacados |
-| Crema | `#F7F2EB` | Fondos claros |
+| Nombre | Hex |
+|---|---|
+| Negro | `#000000` |
+| Lima | `#C6FF3D` |
+| Blanco | `#FFFFFF` |
+| Gris texto secundario | `#A9A9A9` |
 
-## Tipografía
-**Sora** (gratis, Google Fonts): SemiBold para títulos y Regular para textos.
-
-## Regenerar
-`generar-logo.js` crea los SVG (el texto ya está convertido a trazos, así que no hace falta tener la fuente instalada). Necesita `opentype.js` y la fuente Sora en `fonts/`.
+## Descriptor
+**GROWTH MARKETING**, en inglés: funciona para el mercado internacional y es una palabra clave que buscan los recruiters.

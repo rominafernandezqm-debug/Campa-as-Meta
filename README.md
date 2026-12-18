@@ -15,7 +15,7 @@ Negocio digital: un kit de Meta Ads + prompts de IA para entrenadores personales
 | [`kit/guia-clientes-en-piloto-automatico.pdf`](kit/guia-clientes-en-piloto-automatico.pdf) | Guía principal del kit (30 páginas). Fuente: `kit/guia.html`; regenerar con `node kit/generar-guia.js` |
 | [`kit/50-prompts-clientes-en-piloto-automatico.pdf`](kit/50-prompts-clientes-en-piloto-automatico.pdf) | Biblioteca de 50 prompts del kit (PDF). Versión para copiar: [`kit/prompts.md`](kit/prompts.md) |
 | [`kit/prompts.js`](kit/prompts.js) | Fuente única de los 50 prompts. Tras editarla: `node kit/generar-prompts.js` |
-| [`marca/`](marca/README.md) | Logo de **Ideanza**: versiones, colores, tipografía, foto y portadas de LinkedIn |
+| [`marca/`](marca/README.md) | Logos oficiales de **Ideanza** y portadas de LinkedIn (página y perfil personal) |
 | [`linkedin/README.md`](linkedin/README.md) | Cómo conectar LinkedIn por API (gratis) y publicar con `node linkedin/publicar.js` |
 | [`linkedin/revision-perfil.md`](linkedin/revision-perfil.md) | Revisión del perfil de LinkedIn con textos listos para copiar |
 | [`linkedin/posts-linkedin.md`](linkedin/posts-linkedin.md) | 6 posts de LinkedIn para atraer clientes de Meta Ads |

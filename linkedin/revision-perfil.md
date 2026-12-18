@@ -135,7 +135,7 @@ Pedile a excompañeros de Smile, Shake Again y Quiroga que **validen** Estrategi
 1. **URL personalizada:** *Editar perfil público y URL* → `linkedin.com/in/rominafernandez` (o `romina-fernandez-ideanza`).
 2. **Ofrecer servicios:** en tu perfil, *Abierto a → Prestación de servicios*. Elegí: Consultoría de marketing, Marketing digital, Publicidad en línea, Analítica. Aparecés en las búsquedas de quien contrata.
 3. **Destacados:** fijá tu mejor post, el link a la landing de Ideanza y un caso de éxito.
-4. **Portada y foto:** usá la portada de Ideanza (`marca/linkedin-portada-perfil.png`). Foto: cara de frente, buena luz, fondo liso, sonriendo.
+4. **Portada y foto:** usá la portada personal de Ideanza (`marca/ideanza-portada-perfil-personal.png`). Foto: cara de frente, buena luz, fondo liso, sonriendo.
 5. **Recomendaciones:** pedí 2–3 a ex jefes o clientes (Smile, Shake Again, Quiroga). Son prueba social directa.
 6. **Idiomas:** corregí "Ingles" → "Inglés".
 7. **Actividad:** publicá 2–3 veces por semana (ya tenés el publicador por API listo).
